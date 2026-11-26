@@ -1,0 +1,26 @@
+**ImageSrv**
+
+- [דף הבית](Home)
+
+**מדריכים**
+
+- [התקנת השרת](server-install)
+- [הגדרות הסוויץ' (Cisco)](switch-checklist-cisco)
+- [מדריך המנהל](admin-guide-he)
+
+**שאר המדריכים**
+
+- [מקורות למדריך מנהל ה-IT (`docs/guides/admin-guide-he.md`, ‏#1474)](admin-guide-sources)
+- [חבילות דרייברים — מ-driver pack של היצרן לשרת](driver-packages)
+- [התראות במייל — הגדרה, ו-OAuth למכללה (#1751)](email-alerts)
+- [שיכפול מקומי במחשב השיכפול — מדריך לטכנאי](local-clone)
+- [עדכון אימג' בתוך VM על השרת (‏#1334)](vm-update)
+
+**ארכיטקטורה**
+
+- [ה-initramfs והסוכן](agent)
+- [מחולל ה-grub.cfg](grub-generator)
+- [ImageSrv — מסמך אפיון](imagesrv-spec)
+- [ImageSrv — ממשקי הנתונים](interfaces)
+- [מודל האמון — אתחול ומשימה](security-model)
+- [השרת והקונסולה](server)
