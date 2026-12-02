@@ -23,6 +23,7 @@
 - [מחולל ה-grub.cfg](grub-generator)
 - [ImageSrv — מסמך אפיון](imagesrv-spec)
 - [ImageSrv — ממשקי הנתונים](interfaces)
+- [Poseidon: המוח של השרת](poseidon)
 - [מודל האמון — אתחול ומשימה](security-model)
 - [השרת והקונסולה](server)
 - [Trident — מנוע החתיכות](trident)
