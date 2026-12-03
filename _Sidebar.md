@@ -13,7 +13,9 @@
 - [מקורות למדריך מנהל ה-IT (`docs/guides/admin-guide-he.md`, ‏#1474)](admin-guide-sources)
 - [חבילות דרייברים — מ-driver pack של היצרן לשרת](driver-packages)
 - [התראות במייל — הגדרה, ו-OAuth למכללה (#1751)](email-alerts)
+- [כללי חומת האש של המכללה: מה לפתוח, ומה נשאר בתוך וילן ההפצה](firewall-rules)
 - [שיכפול מקומי במחשב השיכפול — מדריך לטכנאי](local-clone)
+- [הגדרות הסוויץ' לפני התקנה במכללה (דוגמה ל-Cisco)](switch-setup-cisco)
 - [שאלות נפוצות ותקלות](troubleshooting)
 - [עדכון אימג' בתוך VM על השרת (‏#1334)](vm-update)
 
