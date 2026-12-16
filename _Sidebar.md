@@ -11,6 +11,7 @@
 **שאר המדריכים**
 
 - [מקורות למדריך מנהל ה-IT (`docs/guides/admin-guide-he.md`, ‏#1474)](admin-guide-sources)
+- [מטריצת תאימות](compatibility)
 - [חבילות דרייברים — מ-driver pack של היצרן לשרת](driver-packages)
 - [התראות במייל — הגדרה, ו-OAuth למכללה (#1751)](email-alerts)
 - [כללי חומת האש של המכללה: מה לפתוח, ומה נשאר בתוך וילן ההפצה](firewall-rules)
@@ -41,3 +42,4 @@
 **מסמכים נוספים**
 
 - [מדידות ביצועים](benchmarks)
+- [מה בהיקף: שלוש אבני דרך](roadmap)
